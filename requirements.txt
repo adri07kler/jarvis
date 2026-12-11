@@ -1,0 +1,8 @@
+PyQt6>=6.6
+requests>=2.31
+psutil>=5.9
+edge-tts>=6.1
+SpeechRecognition>=3.10
+pygame>=2.5
+uiautomation>=2.0
+playwright>=1.40

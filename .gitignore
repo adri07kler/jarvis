@@ -1,0 +1,6 @@
+memory.json
+memory.bak.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/

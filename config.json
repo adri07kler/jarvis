@@ -1,0 +1,18 @@
+{
+  "model": "qwen2.5:7b",
+  "voice": "es-MX-DaliaNeural",
+  "face_behavior": "auto_hide",
+  "idle_timeout": 300,
+  "auto_start": true,
+  "memory_max_facts": 50,
+  "memory_max_summaries": 10,
+  "memory_max_size_kb": 16,
+  "opencode_port": 11435,
+  "ollama_url": "http://localhost:11434",
+  "hotkey": "ctrl+shift+j",
+  "personality": {
+    "name": "Jarvis",
+    "style": "servicial, algo sarcastico, leal. Habla en espanol casual.",
+    "greeting": "Hola, senor. En que puedo ayudarle?"
+  }
+}
